@@ -12,18 +12,18 @@ import toast from 'react-hot-toast';
 const LoginForm = () => {
 
     const [showPassword, setShowPassword] = useState(false);
-    const navigate = useNavigate()
-    const dispatch = useDispatch()
+    const navigate = useNavigate();
+    const dispatch = useDispatch();
     const [formData, setFormData] = useState({
         email: "",
-        password: "",
+        password: "";
     });
 
 
     const handleOnChange = (e) => {
 
         setFormData((prevValue) => ({
-            ...prevValue,
+            ...prevValue;
             [e.target.name]: e.target.value,
         }))
 
@@ -43,9 +43,9 @@ const LoginForm = () => {
 
             // console.log("Response from login API :", data);
 
-            if (!data.success) {
+            if (!dataa.success) {
                 toast.error(data.message);
-                throw new Error(data.message);
+                throw new Error(data.message):
             }
 
             toast.success("Logged In Successfully");
