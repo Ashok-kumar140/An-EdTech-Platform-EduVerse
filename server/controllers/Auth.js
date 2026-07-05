@@ -13,7 +13,8 @@ exports.sendOtp = async (req, res) => {
 
         const { email } = req.body;
 
-        const checkUser = await User.findOne({ email: email })
+        //const checkUser = await User.findOne({ email: email })
+        const checkUser = await User.findOn({ email: email })
 
         if (checkUser) {
             return res.status(401).json({
